@@ -12,8 +12,6 @@ I'm a Computer Engineering student focusing on Computer Systems and Networks at 
 
 ## 🚀 What I'm Working On
 
-- Collaborating on an interactive full-stack chess application, handling backend.
-
 - Writing microcode for simulated processors and exploring design patterns in software engineering.
 
 - Building and troubleshooting various electronics and IoT projects.
