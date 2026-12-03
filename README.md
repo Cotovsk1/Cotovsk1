@@ -36,12 +36,12 @@
 
 ### 🚀 Highlighted Projects & Experience
 
-- ** Interactive Chess Platform (Backend):** Architected a real-time backend using **FastAPI**, **WebSockets**, and **SQLite** integrated with the **Stockfish** engine. Applied OOP design patterns and covered core logic with a `pytest` suite.
-- ** Custom ARMv7 Linux & Kernel Modules:** Cross-compiled the Linux kernel and **BusyBox** rootfs from source for **QEMU** emulation; wrote C kernel modules (`ktime_t`, symbol exports) and packaged custom CLI tools for Arch Linux (`PKGBUILD`).
-- ** Containerized Microservices & K8s:** Built multi-service Dockerized apps and deployed them to **Kubernetes** with Horizontal Pod Autoscaling (HPA), rolling updates, and rollbacks via `kubectl`.
-- ** Parallel & Distributed Computing (Java):** Implemented multithreaded matrix/vector solvers with custom thread priorities and distributed computing pipelines via **MPJ Express** with CPU affinity benchmarking.
-- ** Real-Time Screen OCR & Input Automation:** Built a desktop utility in Python (`mss`, **OpenCV**, **Tesseract OCR**, `keyboard`) for live screen text recognition and automated typing.
-- ** Numerical Analysis Visualizer:** Developed an interactive GUI in **Flet** & **Matplotlib** demonstrating binary radix sort, Newton interpolation, bisection, and Gaussian elimination.
+- **Interactive Chess Platform (Backend):** Architected a real-time backend using **FastAPI**, **WebSockets**, and **SQLite** integrated with the **Stockfish** engine. Applied OOP design patterns and covered core logic with a `pytest` suite.
+- **Custom ARMv7 Linux & Kernel Modules:** Cross-compiled the Linux kernel and **BusyBox** rootfs from source for **QEMU** emulation; wrote C kernel modules (`ktime_t`, symbol exports) and packaged custom CLI tools for Arch Linux (`PKGBUILD`).
+- **Containerized Microservices & K8s:** Built multi-service Dockerized apps and deployed them to **Kubernetes** with Horizontal Pod Autoscaling (HPA), rolling updates, and rollbacks via `kubectl`.
+- **Parallel & Distributed Computing (Java):** Implemented multithreaded matrix/vector solvers with custom thread priorities and distributed computing pipelines via **MPJ Express** with CPU affinity benchmarking.
+- **Real-Time Screen OCR & Input Automation:** Built a desktop utility in Python (`mss`, **OpenCV**, **Tesseract OCR**, `keyboard`) for live screen text recognition and automated typing.
+- **Numerical Analysis Visualizer:** Developed an interactive GUI in **Flet** & **Matplotlib** demonstrating binary radix sort, Newton interpolation, bisection, and Gaussian elimination.
 
 ---
 
